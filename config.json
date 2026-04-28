@@ -1,0 +1,22 @@
+{
+  "whitelist": [123456789012345678],
+  "log_channel_id": null,
+  "limits": {
+    "channel_delete": {
+      "max_actions": 3,
+      "period_seconds": 10
+    },
+    "role_delete": {
+      "max_actions": 3,
+      "period_seconds": 10
+    },
+    "member_ban": {
+      "max_actions": 3,
+      "period_seconds": 10
+    },
+    "webhook_create": {
+      "max_actions": 3,
+      "period_seconds": 10
+    }
+  }
+}
