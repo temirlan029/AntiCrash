@@ -58,23 +58,15 @@ class AntiCrash(commands.Cog):
             return False
         return True
 
-    async def _get_log_channel(self, guild: discord.Guild) -> discord.TextChannel | None:
-        """Получает лог-канал для отправки уведомлений."""
-        log_channel_id = self.bot.config.get("log_channel_id")
-        if log_channel_id:
-            channel = guild.get_channel(log_channel_id)
-            if isinstance(channel, discord.TextChannel):
-                return channel
-        return None
-
     async def _send_log(self, guild: discord.Guild, embed: discord.Embed):
-        """Отправляет embed-уведомление в лог-канал сервера."""
-        channel = await self._get_log_channel(guild)
-        if channel:
+        """Отправляет embed-уведомление в канал #log-security через Logging ког."""
+        logging_cog = self.bot.get_cog("Logging")
+        if logging_cog:
             try:
+                channel = await logging_cog.get_or_create_log_channel(guild, "security", "log-security")
                 await channel.send(embed=embed)
-            except discord.Forbidden:
-                print(f"[AntiCrash] Нет прав для отправки в лог-канал {channel.id}")
+            except Exception as e:
+                print(f"[AntiCrash] Ошибка отправки лога: {e}")
 
     async def _punish_user(self, guild: discord.Guild, user_id: int, reason: str):
         """

@@ -55,6 +55,10 @@ async def load_extensions():
     """Загружает все коги (расширения) бота."""
     cogs = [
         "cogs.anticrash",
+        "cogs.antinuke",
+        "cogs.logging",
+        "cogs.recovery",
+        "cogs.commands",
     ]
     for cog in cogs:
         try:

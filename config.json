@@ -1,22 +1,38 @@
 {
-  "whitelist": [123456789012345678],
-  "log_channel_id": null,
-  "limits": {
-    "channel_delete": {
-      "max_actions": 3,
-      "period_seconds": 10
-    },
-    "role_delete": {
-      "max_actions": 3,
-      "period_seconds": 10
-    },
-    "member_ban": {
-      "max_actions": 3,
-      "period_seconds": 10
-    },
-    "webhook_create": {
-      "max_actions": 3,
-      "period_seconds": 10
+    "whitelist": [846507833599983647],
+    "log_channel_id": null,
+    "limits": {
+        "channel_delete": {
+            "max_actions": 3,
+            "period_seconds": 10
+        },
+        "role_delete": {
+            "max_actions": 3,
+            "period_seconds": 10
+        },
+        "member_ban": {
+            "max_actions": 3,
+            "period_seconds": 10
+        },
+        "webhook_create": {
+            "max_actions": 3,
+            "period_seconds": 10
+        },
+        "channel_create": {
+            "max_actions": 3,
+            "period_seconds": 10
+        },
+        "role_create": {
+            "max_actions": 3,
+            "period_seconds": 10
+        },
+        "dangerous_perms": {
+            "max_actions": 2,
+            "period_seconds": 10
+        },
+        "member_join": {
+            "max_actions": 10,
+            "period_seconds": 15
+        }
     }
-  }
 }

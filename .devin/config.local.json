@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(mkdir)",
+      "Exec(rm)",
+      "Exec(git init)",
+      "Exec(ls)",
+      "Exec(cat nul)",
+      "Exec(git add)",
+      "Exec(git commit)",
+      "Exec(git config)",
+      "Exec(cat)",
+      "Exec(git remote)",
+      "Exec(uv run)",
+      "Exec(git status)"
+    ]
+  }
+}
